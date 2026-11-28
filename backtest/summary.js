@@ -27,10 +27,10 @@ window.BACKTEST_SUMMARY = {
   "precisionVal": 0
  },
  "tlt": {
-  "medianFwd6mHigh": 0.01452882189438709,
-  "medianFwd6mLow": 0.023631776658689985
+  "medianFwd6mHigh": 0.014529552759258824,
+  "medianFwd6mLow": 0.023631875562225124
  },
- "syntheticTltCorr": 0.9806379469503237,
+ "syntheticTltCorr": 0.9806380235719407,
  "thresholdChanges": [],
  "latest": {
   "date": "2026-11-28",
