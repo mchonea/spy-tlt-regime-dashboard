@@ -1,5 +1,5 @@
 window.BACKTEST_SUMMARY = {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "dataThrough": "2026-11-27",
  "liveDate": "2026-11-28",
  "bears": {
@@ -27,10 +27,10 @@ window.BACKTEST_SUMMARY = {
   "precisionVal": 0
  },
  "tlt": {
-  "medianFwd6mHigh": 0.014529552759258824,
-  "medianFwd6mLow": 0.023631875562225124
+  "medianFwd6mHigh": 0.01453005660193063,
+  "medianFwd6mLow": 0.02363177905459024
  },
- "syntheticTltCorr": 0.9806380235719407,
+ "syntheticTltCorr": 0.9806380319662491,
  "thresholdChanges": [],
  "latest": {
   "date": "2026-11-28",
