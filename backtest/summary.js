@@ -27,10 +27,10 @@ window.BACKTEST_SUMMARY = {
   "precisionVal": 0
  },
  "tlt": {
-  "medianFwd6mHigh": 0.014529566987030007,
-  "medianFwd6mLow": 0.023567757838655723
+  "medianFwd6mHigh": 0.014529563430084602,
+  "medianFwd6mLow": 0.02356743982510978
  },
- "syntheticTltCorr": 0.9809117919194511,
+ "syntheticTltCorr": 0.980911562129804,
  "thresholdChanges": [],
  "latest": {
   "date": "2026-12-01",
@@ -42,7 +42,7 @@ window.BACKTEST_SUMMARY = {
   "confirmed": false,
   "quadrant": "RISKON",
   "unconfirmed": false,
-  "rho": -0.05720089305355435,
+  "rho": -0.057201547755641576,
   "shock": "Inflation/rates shock",
   "confidenceMet": 0,
   "confidenceApplies": false
