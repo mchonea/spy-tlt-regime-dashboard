@@ -1,5 +1,5 @@
 window.BACKTEST_SUMMARY = {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "dataThrough": "2026-12-04",
  "liveDate": "2026-12-05",
  "bears": {
@@ -27,10 +27,10 @@ window.BACKTEST_SUMMARY = {
   "precisionVal": 0
  },
  "tlt": {
-  "medianFwd6mHigh": 0.014528827756314144,
-  "medianFwd6mLow": 0.02328921796840855
+  "medianFwd6mHigh": 0.014529433297236771,
+  "medianFwd6mLow": 0.023288975981636373
  },
- "syntheticTltCorr": 0.9808934567548819,
+ "syntheticTltCorr": 0.980877312296363,
  "thresholdChanges": [],
  "latest": {
   "date": "2026-12-05",
@@ -42,7 +42,7 @@ window.BACKTEST_SUMMARY = {
   "confirmed": false,
   "quadrant": "RISKON",
   "unconfirmed": false,
-  "rho": -0.11101110050442704,
+  "rho": -0.11069685931034405,
   "shock": "Inflation/rates shock",
   "confidenceMet": 0,
   "confidenceApplies": false
