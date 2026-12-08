@@ -1,6 +1,6 @@
 # SPY–TLT Regime Dashboard: Backtest Report
 
-Generated 2026-12-08 by `backtest\run-backtest.js` using the same `scoring.js` / `config.js` as the dashboard. Data through 2026-12-04.
+Generated 2026-12-08 by `backtest\run-backtest.js` using the same `scoring.js` / `config.js` as the dashboard. Data through 2026-12-07.
 
 > **Read this first.** The sample contains only 4 bear markets (≥20% drawdown) and 4 NBER recessions since 1990, and they overlap. Everything below is a sanity check on whether the scores behaved sensibly, **not proof** that they work. Thresholds were set before looking at results; any change is listed under "Threshold changes".
 
@@ -33,7 +33,7 @@ Generated 2026-12-08 by `backtest\run-backtest.js` using the same `scoring.js` /
 | SAHMREALTIME | 1959-12-01 | 2026-11-01 | 1959 |
 | ICSA | 1967-01-07 | 2026-11-28 | 1967 |
 | NFCI | 1971-01-08 | 2026-11-27 | 1971 |
-| BAA10Y | 1986-01-02 | 2026-12-03 | 1986 |
+| BAA10Y | 1986-01-02 | 2026-12-04 | 1986 |
 | VIXCLS | 1990-01-02 | 2026-12-04 | 1990 |
 | USREC | 1854-12-01 | 2026-11-01 | 1854 |
 
@@ -186,23 +186,23 @@ Quadrant needs both scores. TLT score has full indicator coverage only from 2003
 | Bond rally, stocks OK (S≤45, T≥46) | 54.1% | 4.0% [-4% – 10%] | 6.5% [-4% – 16%] | 12.4% [2% – 25%] | 1.3% [-7% – 9%] | 2.4% [-6% – 16%] | 6.6% [-8% – 23%] |
 | Risk-on / rates pressure (S≤45, T≤45) | 22.5% | 2.5% [-4% – 9%] | 5.9% [-2% – 15%] | 11.7% [-3% – 22%] | 2.5% [-4% – 9%] | 6.0% [-4% – 13%] | 7.4% [-4% – 24%] |
 
-### 2013–present (validation) (3503 sessions)
+### 2013–present (validation) (3504 sessions)
 
 | Quadrant | Share of days | SPY 3m | SPY 6m | SPY 12m | TLT 3m | TLT 6m | TLT 12m |
 |---|---|---|---|---|---|---|---|
 | Flight to quality (S≥46, T≥46) | 4.6% | 11.9% [-0% – 21%] | 19.8% [5% – 31%] | 37.7% [17% – 55%] | 0.1% [-7% – 3%] | -2.4% [-9% – 8%] | -10.5% [-16% – 4%] |
 | Duration won't hedge (S≥46, T≤45) | 0.7% | 6.5% [-5% – 15%] | 15.4% [1% – 22%] | 20.0% [14% – 40%] | 0.2% [-11% – 5%] | -2.3% [-12% – 6%] | -8.8% [-13% – 2%] |
-| Bond rally, stocks OK (S≤45, T≥46) | 62.8% | 4.2% [-3% – 10%] | 7.8% [-2% – 15%] | 15.1% [-1% – 25%] | 0.6% [-8% – 8%] | 1.5% [-11% – 13%] | -0.0% [-10% – 23%] |
+| Bond rally, stocks OK (S≤45, T≥46) | 62.8% | 4.2% [-3% – 10%] | 7.8% [-2% – 15%] | 15.0% [-1% – 25%] | 0.6% [-8% – 8%] | 1.5% [-11% – 13%] | -0.0% [-10% – 23%] |
 | Risk-on / rates pressure (S≤45, T≤45) | 31.8% | 3.8% [-8% – 10%] | 7.6% [-6% – 16%] | 16.1% [-5% – 29%] | 0.2% [-9% – 8%] | 0.1% [-14% – 10%] | 1.3% [-13% – 17%] |
 
-### 2003–present (main) (6020 sessions)
+### 2003–present (main) (6021 sessions)
 
 | Quadrant | Share of days | SPY 3m | SPY 6m | SPY 12m | TLT 3m | TLT 6m | TLT 12m |
 |---|---|---|---|---|---|---|---|
 | Flight to quality (S≥46, T≥46) | 11.0% | 3.7% [-16% – 17%] | 9.3% [-32% – 27%] | 21.0% [-37% – 47%] | 1.5% [-8% – 9%] | -0.2% [-9% – 12%] | 4.6% [-15% – 16%] |
 | Duration won't hedge (S≥46, T≤45) | 1.8% | 8.7% [-9% – 15%] | 16.3% [-15% – 25%] | 18.3% [-41% – 40%] | 1.4% [-9% – 8%] | 2.9% [-7% – 8%] | 6.9% [-9% – 17%] |
 | Bond rally, stocks OK (S≤45, T≥46) | 59.2% | 4.2% [-3% – 10%] | 7.3% [-3% – 15%] | 14.0% [-0% – 25%] | 0.9% [-7% – 8%] | 1.8% [-9% – 14%] | 4.0% [-9% – 23%] |
-| Risk-on / rates pressure (S≤45, T≤45) | 27.9% | 3.3% [-6% – 9%] | 6.7% [-4% – 16%] | 13.9% [-5% – 27%] | 1.1% [-8% – 8%] | 2.3% [-11% – 12%] | 4.5% [-12% – 20%] |
+| Risk-on / rates pressure (S≤45, T≤45) | 28.0% | 3.3% [-6% – 9%] | 6.7% [-4% – 16%] | 13.9% [-5% – 27%] | 1.1% [-8% – 8%] | 2.3% [-11% – 12%] | 4.5% [-12% – 20%] |
 
 ## 6. Flight-to-quality precision and recall
 
@@ -211,8 +211,8 @@ FTQ window = next 6 months SPY total return ≤ −10% **and** TLT ≥ +5%. Both
 | Period | Days w/ fwd data | Base rate FTQ window | Quadrant days | Precision | Recall | FTQ windows (days) | Confirmed-only precision | Confirmed-only recall |
 |---|---|---|---|---|---|---|---|---|
 | 2003–2012 (calibration) | 2517 | 6.9% | 503 | 25.8% | 81.0% | 174 | 25.8% (503 days) | 81.0% |
-| 2013–present (validation) | 3377 | 0.7% | 162 | 0.0% | 0.0% | 22 | 0.0% (151 days) | 0.0% |
-| 2003–present | 5894 | 3.3% | 665 | 19.5% | 71.9% | 196 | 19.9% (654 days) | 71.9% |
+| 2013–present (validation) | 3378 | 0.7% | 162 | 0.0% | 0.0% | 22 | 0.0% (151 days) | 0.0% |
+| 2003–present | 5895 | 3.3% | 665 | 19.5% | 71.9% | 196 | 19.9% (654 days) | 71.9% |
 | 1990–2002 (supplementary) | 3280 | 7.5% | 421 | 9.7% | 62.8% | 247 | 13.2% (310 days) | 62.8% |
 
 "Confirmed-only" excludes days downgraded to "unconfirmed" because the 63-day SPY/TLT correlation was above +0.2.
@@ -260,12 +260,12 @@ Median 6-mo forward TLT return: **1.9%** for T ≥ 46 (n=1865) vs **5.4%** for T
 |---|---|---|
 | 0–25 | -0.1% / -2.5% / 49% (189) | -4.5% / -2.4% / 35% (189) |
 | 26–45 | 0.0% / -0.4% / 50% (885) | 1.9% / 1.6% / 57% (848) |
-| 46–65 | 0.1% / 0.4% / 50% (804) | -0.6% / 1.5% / 48% (726) |
+| 46–65 | 0.1% / 0.4% / 50% (805) | -0.6% / 1.5% / 48% (727) |
 | 66–80 | 1.3% / 1.5% / 55% (1034) | -1.0% / 1.3% / 48% (1023) |
 | 81–100 | 1.8% / 1.6% / 55% (465) | -1.6% / 3.8% / 47% (465) |
-| **All days** | 0.6% / 0.5% / 52% (3377) | -0.1% / 1.6% / 49% (3251) |
+| **All days** | 0.6% / 0.5% / 52% (3378) | -0.2% / 1.5% / 49% (3252) |
 
-Median 6-mo forward TLT return: **1.0%** for T ≥ 46 (n=2303) vs **0.0%** for T ≤ 45 (n=1074); difference 1.0%.
+Median 6-mo forward TLT return: **1.0%** for T ≥ 46 (n=2304) vs **0.0%** for T ≤ 45 (n=1074); difference 1.0%.
 
 ## 8. Episode hand-check
 
@@ -305,8 +305,8 @@ Metrics per period (SPY side: bear markets + recessions flagged, median lead in 
 |---|---|---|---|
 | Baseline (spec values) | 5/5 flagged, lead 4.5, FA 1 (20 d), TLT spread -3.5% | 3/3 flagged, lead -0.7, FA 2 (49 d), TLT spread 1.0% | – |
 | TLT curve rule: GREEN if 30Y 20-day change < 0 (any 2Y move) | 5/5 flagged, lead 4.5, FA 1 (20 d), TLT spread -3.4% | 3/3 flagged, lead -0.7, FA 2 (49 d), TLT spread 1.0% | not adopted (1798 sessions changed) |
-| SPY curve: re-steepening ALERT only if inverted within last 12 months | 5/5 flagged, lead 4.5, FA 1 (20 d), TLT spread -3.5% | 3/3 flagged, lead -0.7, FA 2 (49 d), TLT spread 1.0% | not adopted (1181 sessions changed) |
-| SPY VIX: 50-day avg thresholds 22 / 18 | 5/5 flagged, lead 4.5, FA 1 (20 d), TLT spread -3.5% | 3/3 flagged, lead -0.7, FA 2 (49 d), TLT spread 1.0% | not adopted (1971 sessions changed) |
+| SPY curve: re-steepening ALERT only if inverted within last 12 months | 5/5 flagged, lead 4.5, FA 1 (20 d), TLT spread -3.5% | 3/3 flagged, lead -0.7, FA 2 (49 d), TLT spread 1.0% | not adopted (1182 sessions changed) |
+| SPY VIX: 50-day avg thresholds 22 / 18 | 5/5 flagged, lead 4.5, FA 1 (20 d), TLT spread -3.5% | 3/3 flagged, lead -0.7, FA 2 (49 d), TLT spread 1.0% | not adopted (1972 sessions changed) |
 | SPY trend: ALERT after 5 straight sessions below SMA | 5/5 flagged, lead 4.5, FA 1 (20 d), TLT spread -3.5% | 3/3 flagged, lead -0.7, FA 2 (49 d), TLT spread 1.0% | not adopted (57 sessions changed) |
 | SPY payrolls: thresholds 75k / 125k | 5/5 flagged, lead 4.5, FA 1 (20 d), TLT spread -3.5% | 3/3 flagged, lead -0.7, FA 2 (49 d), TLT spread 1.0% | not adopted (932 sessions changed) |
 | SPY claims: thresholds 15% / 7.5% | 5/5 flagged, lead 4.5, FA 1 (20 d), TLT spread -3.5% | 3/3 flagged, lead -0.7, FA 3 (69 d), TLT spread 1.0% | not adopted (1010 sessions changed) |
