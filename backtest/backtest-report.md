@@ -1,6 +1,6 @@
 # SPY–TLT Regime Dashboard: Backtest Report
 
-Generated 2026-12-07 by `backtest\run-backtest.js` using the same `scoring.js` / `config.js` as the dashboard. Data through 2026-12-04.
+Generated 2026-12-08 by `backtest\run-backtest.js` using the same `scoring.js` / `config.js` as the dashboard. Data through 2026-12-04.
 
 > **Read this first.** The sample contains only 4 bear markets (≥20% drawdown) and 4 NBER recessions since 1990, and they overlap. Everything below is a sanity check on whether the scores behaved sensibly, **not proof** that they work. Thresholds were set before looking at results; any change is listed under "Threshold changes".
 
@@ -19,27 +19,27 @@ Generated 2026-12-07 by `backtest\run-backtest.js` using the same `scoring.js` /
 
 | Series | First obs | Last obs | Spec expected |
 |---|---|---|---|
-| DGS30 | 1977-02-15 | 2026-12-03 | 1977 |
-| DGS20 | 1962-01-02 | 2026-12-03 | 1993 (+1962–86) |
-| DGS10 | 1962-01-02 | 2026-12-03 | 1962 |
-| DGS2 | 1976-06-01 | 2026-12-03 | 1976 |
-| DFII10 | 2003-01-02 | 2026-12-03 | 2003 |
-| T10YIE | 2003-01-02 | 2026-12-04 | 2003 |
-| DFF | 1954-07-01 | 2026-12-03 | 1954 |
+| DGS30 | 1977-02-15 | 2026-12-04 | 1977 |
+| DGS20 | 1962-01-02 | 2026-12-04 | 1993 (+1962–86) |
+| DGS10 | 1962-01-02 | 2026-12-04 | 1962 |
+| DGS2 | 1976-06-01 | 2026-12-04 | 1976 |
+| DFII10 | 2003-01-02 | 2026-12-04 | 2003 |
+| T10YIE | 2003-01-02 | 2026-12-07 | 2003 |
+| DFF | 1954-07-01 | 2026-12-04 | 1954 |
 | UNRATE | 1948-01-01 | 2026-11-01 | 1948 |
 | PAYEMS | 1939-01-01 | 2026-11-01 | 1939 |
-| BAMLH0A0HYM2 | 2023-12-05 | 2026-12-03 | 1996 (verify) |
-| T10Y3M | 1982-01-04 | 2026-12-04 | 1982 |
+| BAMLH0A0HYM2 | 2023-12-08 | 2026-12-04 | 1996 (verify) |
+| T10Y3M | 1982-01-04 | 2026-12-07 | 1982 |
 | SAHMREALTIME | 1959-12-01 | 2026-11-01 | 1959 |
 | ICSA | 1967-01-07 | 2026-11-28 | 1967 |
 | NFCI | 1971-01-08 | 2026-11-27 | 1971 |
 | BAA10Y | 1986-01-02 | 2026-12-03 | 1986 |
-| VIXCLS | 1990-01-02 | 2026-12-03 | 1990 |
+| VIXCLS | 1990-01-02 | 2026-12-04 | 1990 |
 | USREC | 1854-12-01 | 2026-11-01 | 1854 |
 
 **Prices:** SPY from 1993-01-29 (dividend-adjusted close, Yahoo Finance); before that ^GSPC **price-only** (excludes dividends, understating pre-1993 total returns by about 3% a year), rescaled for continuity. TLT from 2002-07-30 (adjusted close); before that a **synthetic TLT** built from DGS20 (DGS30 where DGS20 is missing) with D = 16.5, C = 380. XLY/XLP from 1998-12 (the cyclicals/defensives indicator is unavailable before then and the score is rescaled).
 
-**Truncated history: BAMLH0A0HYM2 (ICE BofA high-yield OAS) starts 2023-12-05** on FRED (ICE licensing limits FRED to about 3 years). The High-yield spread indicator therefore scores only from 2023-12-05; before that the SPY score relies on BAA10Y for credit, and the TLT score's high-yield indicator is missing (10 weight points rescaled). This is why the Baa–10Y indicator is in the spec.
+**Truncated history: BAMLH0A0HYM2 (ICE BofA high-yield OAS) starts 2023-12-08** on FRED (ICE licensing limits FRED to about 3 years). The High-yield spread indicator therefore scores only from 2023-12-08; before that the SPY score relies on BAA10Y for credit, and the TLT score's high-yield indicator is missing (10 weight points rescaled). This is why the Baa–10Y indicator is in the spec.
 
 **Synthetic TLT validation:** monthly-return correlation synthetic vs actual TLT over 293 months = **0.9809** (annualised tracking error 2.74%) using the spec's D = 16.5, C = 380 (no tuning needed; target was > 0.95).
 
@@ -48,7 +48,7 @@ Generated 2026-12-07 by `backtest\run-backtest.js` using the same `scoring.js` /
 **Limitations**
 - PAYEMS and UNRATE are **current vintages** (revised). Real-time prints were weaker/noisier, so the payroll and labor indicators here are somewhat cleaner than what was known at the time. SAHMREALTIME is already real-time. ALFRED vintages were not used.
 - Small sample (see top). Overlapping windows and serial correlation mean the effective number of independent observations is far smaller than the number of days.
-- Pre-2003 the TLT score is missing DFII10 and T10YIE (40 of 100 weight points) and, throughout, the high-yield spread before 2023-12-05, so earlier scores are rescaled and less reliable. The 2002-02 → 2006-02 gap in DGS30 also removes the 30Y and curve indicators in that stretch.
+- Pre-2003 the TLT score is missing DFII10 and T10YIE (40 of 100 weight points) and, throughout, the high-yield spread before 2023-12-08, so earlier scores are rescaled and less reliable. The 2002-02 → 2006-02 gap in DGS30 also removes the 30Y and curve indicators in that stretch.
 - The TLT score was built with knowledge of the post-2020 period; the 1990–2012 calibration/2013+ validation split reduces, but does not remove, hindsight.
 - Yahoo prices are unofficial; the final row is the latest close or an intraday print.
 
