@@ -1,7 +1,7 @@
 window.BACKTEST_SUMMARY = {
- "generated": "2026-12-09",
- "dataThrough": "2026-12-08",
- "liveDate": "2026-12-09",
+ "generated": "2026-12-10",
+ "dataThrough": "2026-12-09",
+ "liveDate": "2026-12-10",
  "bears": {
   "n": 4,
   "detected": 4,
@@ -22,18 +22,18 @@ window.BACKTEST_SUMMARY = {
  "ftq": {
   "precision": 0.19548872180451127,
   "recall": 0.7193877551020408,
-  "baseRate": 0.03324287652645862,
+  "baseRate": 0.03323723927420722,
   "precisionCal": 0.2584493041749503,
   "precisionVal": 0
  },
  "tlt": {
-  "medianFwd6mHigh": 0.014528933165110836,
-  "medianFwd6mLow": 0.023094954896580644
+  "medianFwd6mHigh": 0.014495291309636782,
+  "medianFwd6mLow": 0.023095260144949892
  },
- "syntheticTltCorr": 0.9808893249960255,
+ "syntheticTltCorr": 0.9808248837882277,
  "thresholdChanges": [],
  "latest": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "S": 45,
   "T": 50,
   "A": 0.5,
@@ -42,7 +42,7 @@ window.BACKTEST_SUMMARY = {
   "confirmed": true,
   "quadrant": "BONDRALLY",
   "unconfirmed": false,
-  "rho": -0.11940550376547801,
+  "rho": -0.12634121261574996,
   "shock": "Inflation/rates shock",
   "confidenceMet": 1,
   "confidenceApplies": false
