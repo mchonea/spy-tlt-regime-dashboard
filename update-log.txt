@@ -1,29 +1,3 @@
-2026-12-16 05:50:50  OK    SPY              8527 rows  1993-01-29 -> 2026-12-14  [Yahoo]
-2026-12-16 05:50:51  OK    TLT              6134 rows  2002-07-30 -> 2026-12-14  [Yahoo]
-2026-12-16 05:50:52  OK    XLY              7037 rows  1998-12-22 -> 2026-12-14  [Yahoo]
-2026-12-16 05:50:53  OK    XLP              7037 rows  1998-12-22 -> 2026-12-14  [Yahoo]
-2026-12-16 05:50:54  OK    ^GSPC           14360 rows  1970-01-02 -> 2026-12-14  [Yahoo]
-2026-12-16 05:50:54  Wrote market-data.js (17/17 FRED series, 5/5 price series; price source: Yahoo).
-2026-12-16 10:15:35  ---- run start ----
-2026-12-16 10:15:35  FRED source: official API (FRED key: environment)
-2026-12-16 10:15:35  Tiingo key: none
-2026-12-16 10:15:36  OK    DGS30           12452 observations  1977-02-15 -> 2026-12-14
-2026-12-16 10:15:38  OK    DGS20           14533 observations  1962-01-02 -> 2026-12-14
-2026-12-16 10:15:40  OK    DGS10           16222 observations  1962-01-02 -> 2026-12-14
-2026-12-16 10:15:42  OK    DGS2            12630 observations  1976-06-01 -> 2026-12-14
-2026-12-16 10:15:44  OK    DFII10           5991 observations  2003-01-02 -> 2026-12-14
-2026-12-16 10:15:45  OK    T10YIE           5992 observations  2003-01-02 -> 2026-12-15
-2026-12-16 10:15:47  OK    DFF             26465 observations  1954-07-01 -> 2026-12-14
-2026-12-16 10:15:48  OK    UNRATE            946 observations  1948-01-01 -> 2026-11-01
-2026-12-16 10:15:49  OK    PAYEMS           1055 observations  1939-01-01 -> 2026-11-01
-2026-12-16 10:15:51  OK    BAMLH0A0HYM2      784 observations  2023-12-18 -> 2026-12-14
-2026-12-16 10:15:52  OK    T10Y3M          11240 observations  1982-01-04 -> 2026-12-15
-2026-12-16 10:15:54  OK    SAHMREALTIME      803 observations  1959-12-01 -> 2026-11-01
-2026-12-16 10:15:55  OK    ICSA             3127 observations  1967-01-07 -> 2026-12-05
-2026-12-16 10:15:56  OK    NFCI             2918 observations  1971-01-08 -> 2026-12-04
-2026-12-16 10:15:57  OK    BAA10Y          10237 observations  1986-01-02 -> 2026-12-14
-2026-12-16 10:15:57  OK    VIXCLS           9338 observations  1990-01-02 -> 2026-12-14
-2026-12-16 10:15:58  OK    USREC            2064 observations  1854-12-01 -> 2026-11-01
 2026-12-16 10:15:59  OK    SPY              8527 rows  1993-01-29 -> 2026-12-14  [Yahoo]
 2026-12-16 10:16:00  OK    TLT              6134 rows  2002-07-30 -> 2026-12-14  [Yahoo]
 2026-12-16 10:16:01  OK    XLY              7037 rows  1998-12-22 -> 2026-12-14  [Yahoo]
@@ -498,3 +472,29 @@
 2026-12-25 03:18:18  OK    XLP              7045 rows  1998-12-22 -> 2026-12-24  [Yahoo]
 2026-12-25 03:18:19  OK    ^GSPC           14368 rows  1970-01-02 -> 2026-12-24  [Yahoo]
 2026-12-25 03:18:19  Wrote market-data.js (17/17 FRED series, 5/5 price series; price source: Yahoo).
+2026-12-25 18:38:00  ---- run start ----
+2026-12-25 18:38:00  FRED source: official API (FRED key: environment)
+2026-12-25 18:38:00  Tiingo key: none
+2026-12-25 18:38:00  OK    DGS30           12458 observations  1977-02-15 -> 2026-12-22
+2026-12-25 18:38:02  OK    DGS20           14539 observations  1962-01-02 -> 2026-12-22
+2026-12-25 18:38:02  OK    DGS10           16228 observations  1962-01-02 -> 2026-12-22
+2026-12-25 18:38:03  OK    DGS2            12636 observations  1976-06-01 -> 2026-12-22
+2026-12-25 18:38:04  OK    DFII10           5997 observations  2003-01-02 -> 2026-12-22
+2026-12-25 18:38:05  OK    T10YIE           5999 observations  2003-01-02 -> 2026-12-24
+2026-12-25 18:38:06  OK    DFF             26473 observations  1954-07-01 -> 2026-12-22
+2026-12-25 18:38:07  OK    UNRATE            946 observations  1948-01-01 -> 2026-11-01
+2026-12-25 18:38:08  OK    PAYEMS           1055 observations  1939-01-01 -> 2026-11-01
+2026-12-25 18:38:08  OK    BAMLH0A0HYM2      786 observations  2023-12-26 -> 2026-12-23
+2026-12-25 18:38:09  OK    T10Y3M          11247 observations  1982-01-04 -> 2026-12-24
+2026-12-25 18:38:10  OK    SAHMREALTIME      803 observations  1959-12-01 -> 2026-11-01
+2026-12-25 18:38:11  OK    ICSA             3129 observations  1967-01-07 -> 2026-12-19
+2026-12-25 18:38:11  OK    NFCI             2920 observations  1971-01-08 -> 2026-12-18
+2026-12-25 18:38:12  OK    BAA10Y          10244 observations  1986-01-02 -> 2026-12-23
+2026-12-25 18:38:13  OK    VIXCLS           9345 observations  1990-01-02 -> 2026-12-23
+2026-12-25 18:38:14  OK    USREC            2064 observations  1854-12-01 -> 2026-11-01
+2026-12-25 18:38:15  OK    SPY              8535 rows  1993-01-29 -> 2026-12-24  [Yahoo]
+2026-12-25 18:38:16  OK    TLT              6142 rows  2002-07-30 -> 2026-12-24  [Yahoo]
+2026-12-25 18:38:16  OK    XLY              7045 rows  1998-12-22 -> 2026-12-24  [Yahoo]
+2026-12-25 18:38:17  OK    XLP              7045 rows  1998-12-22 -> 2026-12-24  [Yahoo]
+2026-12-25 18:38:18  OK    ^GSPC           14368 rows  1970-01-02 -> 2026-12-24  [Yahoo]
+2026-12-25 18:38:19  Wrote market-data.js (17/17 FRED series, 5/5 price series; price source: Yahoo).
