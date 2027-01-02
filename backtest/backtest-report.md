@@ -1,6 +1,6 @@
 # SPY–TLT Regime Dashboard: Backtest Report
 
-Generated 2027-01-01 by `backtest\run-backtest.js` using the same `scoring.js` / `config.js` as the dashboard. Data through 2026-12-31.
+Generated 2027-01-02 by `backtest\run-backtest.js` using the same `scoring.js` / `config.js` as the dashboard. Data through 2026-12-31.
 
 > **Read this first.** The sample contains only 4 bear markets (≥20% drawdown) and 4 NBER recessions since 1990, and they overlap. Everything below is a sanity check on whether the scores behaved sensibly, **not proof** that they work. Thresholds were set before looking at results; any change is listed under "Threshold changes".
 
@@ -35,7 +35,7 @@ Generated 2027-01-01 by `backtest\run-backtest.js` using the same `scoring.js` /
 | NFCI | 1971-01-08 | 2026-12-25 | 1971 |
 | BAA10Y | 1986-01-02 | 2026-12-30 | 1986 |
 | VIXCLS | 1990-01-02 | 2026-12-30 | 1990 |
-| USREC | 1854-12-01 | 2026-11-01 | 1854 |
+| USREC | 1854-12-01 | 2026-12-01 | 1854 |
 
 **Prices:** SPY from 1993-01-29 (dividend-adjusted close, Yahoo Finance); before that ^GSPC **price-only** (excludes dividends, understating pre-1993 total returns by about 3% a year), rescaled for continuity. TLT from 2002-07-30 (adjusted close); before that a **synthetic TLT** built from DGS20 (DGS30 where DGS20 is missing) with D = 16.5, C = 380. XLY/XLP from 1998-12 (the cyclicals/defensives indicator is unavailable before then and the score is rescaled).
 
